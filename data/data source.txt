@@ -1,3 +1,0 @@
-data source
-
-https://www.kaggle.com/datasets/landlord/handwriting-recognition
