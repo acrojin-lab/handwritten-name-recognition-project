@@ -1,0 +1,66 @@
+{
+  "method": "Multiclass temperature scaling; each temperature was fitted by minimizing negative log likelihood on validation probabilities only.",
+  "models": {
+    "Random Forest (HOG 8x16)": {
+      "artifact_signature": "c7bb0e625d1eb23241d030da14375548ffea277d55d8930016c886e8e0f49134",
+      "temperature": 0.2576847694315198,
+      "validation": {
+        "images": 3756,
+        "accuracy": 0.8993610223642172,
+        "raw_mean_top1_score": 0.44780230086767414,
+        "calibrated_mean_top1_score": 0.869396448135376,
+        "raw_negative_log_likelihood": 0.9980611052558908,
+        "calibrated_negative_log_likelihood": 0.4136088490486145,
+        "raw_expected_calibration_error": 0.45155872149654297,
+        "calibrated_expected_calibration_error": 0.032048304502765954,
+        "raw_below_50_percent": 2344,
+        "calibrated_below_50_percent": 289
+      },
+      "official_test": {
+        "images": 3785,
+        "accuracy": 0.9001321003963012,
+        "raw_mean_top1_score": 0.44939582762396174,
+        "calibrated_mean_top1_score": 0.8717648386955261,
+        "raw_negative_log_likelihood": 0.9830989531911293,
+        "calibrated_negative_log_likelihood": 0.3714173436164856,
+        "raw_expected_calibration_error": 0.45073627277233946,
+        "calibrated_expected_calibration_error": 0.02879406149588928,
+        "raw_below_50_percent": 2360,
+        "calibrated_below_50_percent": 311
+      }
+    },
+    "Random Forest spatial (HOG)": {
+      "artifact_signature": "40a7238177ea8e569ddc7d018dfb4f03fa7ae4ffa2633f4ddf0f83d924654d75",
+      "temperature": 0.2539839935058368,
+      "validation": {
+        "images": 3756,
+        "accuracy": 0.9022896698615549,
+        "raw_mean_top1_score": 0.46629322131174467,
+        "calibrated_mean_top1_score": 0.876965343952179,
+        "raw_negative_log_likelihood": 0.9402674620402106,
+        "calibrated_negative_log_likelihood": 0.3804866075515747,
+        "raw_expected_calibration_error": 0.43599644854981023,
+        "calibrated_expected_calibration_error": 0.02660442876834838,
+        "raw_below_50_percent": 2242,
+        "calibrated_below_50_percent": 280
+      },
+      "official_test": {
+        "images": 3785,
+        "accuracy": 0.9099075297225891,
+        "raw_mean_top1_score": 0.4695712921253406,
+        "calibrated_mean_top1_score": 0.8812938332557678,
+        "raw_negative_log_likelihood": 0.9139146525488598,
+        "calibrated_negative_log_likelihood": 0.32731202244758606,
+        "raw_expected_calibration_error": 0.4403362375972485,
+        "calibrated_expected_calibration_error": 0.03255936846707897,
+        "raw_below_50_percent": 2220,
+        "calibrated_below_50_percent": 274
+      }
+    }
+  },
+  "notes": [
+    "Temperatures were fitted on validation probabilities only.",
+    "Calibration changes probability scores only; class predictions and accuracy are unchanged.",
+    "Official test statistics are report-only and were not used to fit or choose a temperature."
+  ]
+}

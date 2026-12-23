@@ -1,0 +1,602 @@
+{
+  "dataset": "Kaggle Handwriting Recognition",
+  "evaluated_at_utc": "2026-12-09T18:05:10.747217+00:00",
+  "protocol": {
+    "test_split": "Official written_name_test_v2.csv, same sampled rows for both models.",
+    "test_used_for_model_selection": false,
+    "training_comparison": "The 600/name sample is nested inside the 900/name sample; the larger model adds 300 train images per name.",
+    "writer_ids_available": false,
+    "generalization_limit": "Sample-disjoint; writer-independent performance cannot be established.",
+    "bootstrap": "1000 paired stratified resamples of test images."
+  },
+  "class_names": [
+    "THOMAS",
+    "LEA",
+    "EMMA",
+    "LUCAS",
+    "CAMILLE",
+    "HUGO",
+    "CLEMENT",
+    "MANON",
+    "LOUIS",
+    "THEO",
+    "CHLOE",
+    "ANTOINE"
+  ],
+  "test_images": 2094,
+  "test_sample_cap_per_class": 200,
+  "test_class_counts": {
+    "THOMAS": 200,
+    "LEA": 200,
+    "EMMA": 200,
+    "LUCAS": 177,
+    "CAMILLE": 178,
+    "HUGO": 187,
+    "CLEMENT": 151,
+    "MANON": 175,
+    "LOUIS": 160,
+    "THEO": 154,
+    "CHLOE": 160,
+    "ANTOINE": 152
+  },
+  "models": {
+    "600 examples/name": {
+      "training_images": 7200,
+      "training_images_per_class": 600,
+      "parameters": {
+        "feature": "raw HOG (8x16)",
+        "n_estimators": 200,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "class_weight": "balanced_subsample"
+      },
+      "official_test_metrics": {
+        "accuracy": 0.9297994269340975,
+        "macro_precision": 0.9311744866999964,
+        "macro_recall": 0.9279685864593731,
+        "macro_f1": 0.9287415542554597,
+        "confusion_matrix": [
+          [
+            195,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            197,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            191,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            4,
+            1,
+            1
+          ],
+          [
+            8,
+            0,
+            0,
+            148,
+            0,
+            4,
+            0,
+            0,
+            12,
+            1,
+            4,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            172,
+            0,
+            3,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            5,
+            1,
+            0,
+            1,
+            174,
+            0,
+            1,
+            0,
+            4,
+            0,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            144,
+            0,
+            0,
+            0,
+            0,
+            3
+          ],
+          [
+            7,
+            0,
+            0,
+            1,
+            0,
+            1,
+            1,
+            157,
+            1,
+            0,
+            7,
+            0
+          ],
+          [
+            7,
+            1,
+            0,
+            5,
+            0,
+            4,
+            1,
+            4,
+            137,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            1,
+            8,
+            1,
+            1,
+            8,
+            0,
+            0,
+            1,
+            134,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0,
+            4,
+            0,
+            152,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            146
+          ]
+        ],
+        "per_class": [
+          {
+            "class": "THOMAS",
+            "precision": 0.8666666666666667,
+            "recall": 0.975,
+            "f1": 0.9176470588235294,
+            "support": 200
+          },
+          {
+            "class": "LEA",
+            "precision": 0.9425837320574163,
+            "recall": 0.985,
+            "f1": 0.9633251833740831,
+            "support": 200
+          },
+          {
+            "class": "EMMA",
+            "precision": 0.955,
+            "recall": 0.955,
+            "f1": 0.955,
+            "support": 200
+          },
+          {
+            "class": "LUCAS",
+            "precision": 0.9487179487179487,
+            "recall": 0.8361581920903954,
+            "f1": 0.8888888888888888,
+            "support": 177
+          },
+          {
+            "class": "CAMILLE",
+            "precision": 0.9662921348314607,
+            "recall": 0.9662921348314607,
+            "f1": 0.9662921348314607,
+            "support": 178
+          },
+          {
+            "class": "HUGO",
+            "precision": 0.90625,
+            "recall": 0.93048128342246,
+            "f1": 0.9182058047493403,
+            "support": 187
+          },
+          {
+            "class": "CLEMENT",
+            "precision": 0.9473684210526315,
+            "recall": 0.9536423841059603,
+            "f1": 0.9504950495049505,
+            "support": 151
+          },
+          {
+            "class": "MANON",
+            "precision": 0.9631901840490797,
+            "recall": 0.8971428571428571,
+            "f1": 0.9289940828402367,
+            "support": 175
+          },
+          {
+            "class": "LOUIS",
+            "precision": 0.8782051282051282,
+            "recall": 0.85625,
+            "f1": 0.8670886075949367,
+            "support": 160
+          },
+          {
+            "class": "THEO",
+            "precision": 0.9305555555555556,
+            "recall": 0.8701298701298701,
+            "f1": 0.8993288590604027,
+            "support": 154
+          },
+          {
+            "class": "CHLOE",
+            "precision": 0.9212121212121213,
+            "recall": 0.95,
+            "f1": 0.9353846153846154,
+            "support": 160
+          },
+          {
+            "class": "ANTOINE",
+            "precision": 0.948051948051948,
+            "recall": 0.9605263157894737,
+            "f1": 0.954248366013072,
+            "support": 152
+          }
+        ]
+      }
+    },
+    "900 examples/name": {
+      "training_images": 10800,
+      "training_images_per_class": 900,
+      "parameters": {
+        "feature": "raw HOG (8x16)",
+        "n_estimators": 200,
+        "max_features": "sqrt",
+        "min_samples_leaf": 2,
+        "class_weight": "balanced_subsample"
+      },
+      "official_test_metrics": {
+        "accuracy": 0.9493791786055397,
+        "macro_precision": 0.9494732920005333,
+        "macro_recall": 0.9481352466684618,
+        "macro_f1": 0.948592398773764,
+        "confusion_matrix": [
+          [
+            195,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            198,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            2,
+            194,
+            0,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            6,
+            0,
+            0,
+            156,
+            0,
+            2,
+            0,
+            0,
+            11,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0,
+            173,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            3,
+            2,
+            0,
+            0,
+            174,
+            1,
+            1,
+            0,
+            4,
+            0,
+            1
+          ],
+          [
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            145,
+            0,
+            0,
+            0,
+            0,
+            2
+          ],
+          [
+            1,
+            0,
+            0,
+            2,
+            0,
+            0,
+            0,
+            168,
+            1,
+            0,
+            3,
+            0
+          ],
+          [
+            3,
+            1,
+            0,
+            5,
+            0,
+            4,
+            1,
+            1,
+            145,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            3,
+            0,
+            1,
+            6,
+            0,
+            1,
+            1,
+            141,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            2,
+            0,
+            0,
+            1,
+            1,
+            2,
+            1,
+            153,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0,
+            3,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            146
+          ]
+        ],
+        "per_class": [
+          {
+            "class": "THOMAS",
+            "precision": 0.9198113207547169,
+            "recall": 0.975,
+            "f1": 0.9466019417475728,
+            "support": 200
+          },
+          {
+            "class": "LEA",
+            "precision": 0.9565217391304348,
+            "recall": 0.99,
+            "f1": 0.972972972972973,
+            "support": 200
+          },
+          {
+            "class": "EMMA",
+            "precision": 0.9748743718592965,
+            "recall": 0.97,
+            "f1": 0.9724310776942355,
+            "support": 200
+          },
+          {
+            "class": "LUCAS",
+            "precision": 0.9454545454545454,
+            "recall": 0.8813559322033898,
+            "f1": 0.9122807017543859,
+            "support": 177
+          },
+          {
+            "class": "CAMILLE",
+            "precision": 0.9719101123595506,
+            "recall": 0.9719101123595506,
+            "f1": 0.9719101123595506,
+            "support": 178
+          },
+          {
+            "class": "HUGO",
+            "precision": 0.93048128342246,
+            "recall": 0.93048128342246,
+            "f1": 0.93048128342246,
+            "support": 187
+          },
+          {
+            "class": "CLEMENT",
+            "precision": 0.9539473684210527,
+            "recall": 0.9602649006622517,
+            "f1": 0.9570957095709571,
+            "support": 151
+          },
+          {
+            "class": "MANON",
+            "precision": 0.9655172413793104,
+            "recall": 0.96,
+            "f1": 0.9627507163323782,
+            "support": 175
+          },
+          {
+            "class": "LOUIS",
+            "precision": 0.90625,
+            "recall": 0.90625,
+            "f1": 0.90625,
+            "support": 160
+          },
+          {
+            "class": "THEO",
+            "precision": 0.9463087248322147,
+            "recall": 0.9155844155844156,
+            "f1": 0.9306930693069307,
+            "support": 154
+          },
+          {
+            "class": "CHLOE",
+            "precision": 0.9683544303797469,
+            "recall": 0.95625,
+            "f1": 0.9622641509433962,
+            "support": 160
+          },
+          {
+            "class": "ANTOINE",
+            "precision": 0.954248366013072,
+            "recall": 0.9605263157894737,
+            "f1": 0.9573770491803278,
+            "support": 152
+          }
+        ]
+      }
+    }
+  },
+  "paired_change_900_vs_600": {
+    "accuracy_point_change": 0.019579751671442214,
+    "macro_f1_point_change": 0.019850844518304323,
+    "accuracy_95pct_paired_stratified_bootstrap_ci": [
+      0.010983763132760282,
+      0.02865329512893977
+    ],
+    "macro_f1_95pct_paired_stratified_bootstrap_ci": [
+      0.010931309822600816,
+      0.028988458496109072
+    ]
+  }
+}
