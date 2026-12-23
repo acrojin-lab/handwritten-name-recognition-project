@@ -1,0 +1,13 @@
+.venv/
+.ocr-venv/
+.htr-venv/
+data/raw/
+data/processed/
+models/
+__pycache__/
+*.py[cod]
+*.parquet
+*.pkl
+
+*.joblib
+.env
